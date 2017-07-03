@@ -43,9 +43,10 @@ The first screen is the list of tasks/habits. When you click on each one, the us
 
 #### External services
 * [list which APIs or external services will your app use?]
-Google Calendar API
-Google Charts API
-Facebook Login API
+Google Calendar API,
+Google Charts API,
+Facebook Login API,
+Clock API
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -68,23 +69,29 @@ Facebook Login API
 #### Week 1
 _planing your app_
 * [goals for the week]
+Create first screen and second screen
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
+Create calendar screen and set up alarm
 
 #### Week 3
 * [goals for the week]
+Connecting with friends
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
+Store and points system
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
+Finalize the graphics and how everything looks
 
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
+Make a logo and write descriptions
 
 [Back to top ^](#)
