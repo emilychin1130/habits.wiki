@@ -30,6 +30,7 @@ My app is generalized to be used by everyone of all age groups and interests. Ea
 #### Experience
 [how will your users interact with this app?]
 A normal user would input all their daily/weekly tasks along with an optional time for when they would want to be reminded of this task. Once a task is completed, the user checks it off the list. A power user would be more competitive and aim to keep the streak going and collect more points to unlock more features.
+
 [Back to top ^](#)
 
 ---
