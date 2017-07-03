@@ -50,14 +50,16 @@ Clock API
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * [list all views you will need] list of habits - information from checks used in calendar, add/edit habits, calendar - use information to color code and track calendar
+
 * View Controllers
-  * [list all view controllers you will need]
+  * [list all view controllers you will need] View controller to navigate the different screens, VC to display the habits and its information
+
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
-* [list all Parse data models your app will need]
+* [list all Parse data models your app will need] Obtain data from add/edit habits and display them on first screen, take completed/not completed information from first screen to track on calendar.
 
 [Back to top ^](#)
 
