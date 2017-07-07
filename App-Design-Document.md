@@ -20,15 +20,12 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
 The purpose of my app is to help people stick to their habits. Users can input the habits they want to start/maintain and the app reminds them of the tasks using an alarm and tracks how well users have been doing their habits using a color-coded calendar.
 
 #### Audience
-[who is this app targeting?]
 My app is generalized to be used by everyone of all age groups and interests. Each user customizes what they want to track. This app is perfect for anyone who has trouble remembering daily tasks or wants to start grooming better habits for their lives.
 
 #### Experience
-[how will your users interact with this app?]
 A normal user would input all their daily/weekly tasks along with an optional time for when they would want to be reminded of this task. Once a task is completed, the user checks it off the list. A power user would be more competitive and aim to keep the streak going and collect more points to unlock more features.
 
 [Back to top ^](#)
@@ -38,7 +35,6 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
 - List of tasks/habits
 - More information about habit / Delete
 - Add new habits
@@ -47,7 +43,6 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 - Connect with friends
 
 #### External services
-* [list which APIs or external services will your app use?]
 Google Calendar API
 Google Charts API
 Facebook Login API
