@@ -43,10 +43,10 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 - Connect with friends
 
 #### External services
-Google Calendar API
-Google Charts API
-Facebook Login API
-Clock API
+- Google Calendar API
+- Google Charts API
+- Facebook Login API
+- Clock API
 
 #### Views, View Controllers, and other Classes
 * Views
