@@ -39,13 +39,18 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 
 #### Screens
 * [list the different screens used in the app]
-The first screen is the list of tasks/habits. When you click on each one, the user is directed to another screen that has more information about the task, such as how long the user has been keeping up this habit and when the alarm is set for, and have an option to delete a habit. On the first page, there will also be a button to direct the user to a new page where the user can add new habits. Additionally, the front page will also have a button that takes the user to another page with the color-coded calendar that tracks the users' progress. Lastly, it will also have a button that connects to the page of the "store" where users can trade in their points for upgrades and additional features, such as the ability to add more habits, transfer forgotten tasks to the next day, or see charts/graphs of the progress. Another feature would be to connect with friends and compare their progress when they are working towards the same goal (diets). The connecting with friends part could be removed from the MVP.
+- List of tasks/habits
+- More information about habit / Delete
+- Add new habits
+- Color-coded calendar
+- Store to use points for upgrades (ability to add more habits, transfer forgotten tasks to the next day, or see charts/graphs of the progress)
+- Connect with friends
 
 #### External services
 * [list which APIs or external services will your app use?]
-Google Calendar API,
-Google Charts API,
-Facebook Login API,
+Google Calendar API
+Google Charts API
+Facebook Login API
 Clock API
 
 #### Views, View Controllers, and other Classes
