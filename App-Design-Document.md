@@ -71,12 +71,14 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 #### Week 1
 _planing your app_
 * [goals for the week]
-Create first screen and second screen
+- Create list of habits screen [5 hours]
+- Create more information screen [5 hours]
+- Create add habits screen [5 hours]
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-Create calendar screen and set up alarm
+- Create calendar API [5 days]
 
 #### Week 3
 * [goals for the week]
