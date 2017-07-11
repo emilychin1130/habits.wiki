@@ -45,8 +45,8 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 #### External services
 - Google Calendar API
 - Google Charts API
-- Facebook Login API
 - Clock API
+- Firebase
 
 #### Views, View Controllers, and other Classes
 * Views
