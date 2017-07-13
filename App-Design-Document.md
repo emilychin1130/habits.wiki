@@ -50,16 +50,29 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need] list of habits - information from checks used in calendar, add/edit habits, calendar - use information to color code and track calendar
+  * [list all views you will need]
+- habitsView - list of habits/tasks / points
+- habitDetailsView - more information of habits (i.e. alarm time) / edit alarm time
+- addHabitView - add a habit
+- calendarView - tracking calendar
+- storeView - store
 
 * View Controllers
-  * [list all view controllers you will need] View controller to navigate the different screens, VC to display the habits and its information
+  * [list all view controllers you will need] 
+- habitsViewController
+- habitDetailsViewController
+- addHabitViewController
+- calendarViewController
+- storeViewController
 
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
-* [list all Parse data models your app will need] Obtain data from add/edit habits and display them on first screen, take completed/not completed information from first screen to track on calendar.
+* [list all Firebase data models your app will need]
+- Username
+- Password
+- Progress (days of keeping up the habits)
 
 [Back to top ^](#)
 
@@ -71,31 +84,31 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 #### Week 1
 _planing your app_
 * [goals for the week]
-- Create list of habits screen [5 hours]
-- Create more information screen [5 hours]
-- Create add habits screen [5 hours]
+- Create list of habits screen [5 hours] - UI and Connect to Code
+- Create more information screen [5 hours] - UI and Connect to Code
+- Create add habits screen [5 hours] - UI and Connect to Code except for alarm
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-- Create calendar API [5 days]
+- Add alarm to add habits screen [1 day]
+- Create calendar API [4 days]
 
 #### Week 3
 * [goals for the week]
-Connecting with friends
+- Find and add icons for app [2 hours]
+- Add code for point system and implement it on habitCell [1 day]
+- Build store UI [1 day]
+- Add code behind store [2 days]
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
-Store and points system
+- Finalize everything [1 day]
+- Make logo, … [1 day]
+- Write descriptions [1 day]
+- Ship
 
 #### Week 5
-_starting the polish_
-* [goals for the week]
-Finalize the graphics and how everything looks
 
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
-Make a logo and write descriptions
 
 [Back to top ^](#)
