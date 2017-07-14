@@ -91,8 +91,8 @@ _planing your app_
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-- Add alarm to add habits screen [1 day]
-- Create calendar API [4 days]
+- Add alarm to add habits screen [2 day]
+- Create calendar API [3 days]
 
 #### Week 3
 * [goals for the week]
