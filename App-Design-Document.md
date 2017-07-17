@@ -81,8 +81,8 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 #### Week 1
 _planing your app_
 * [goals for the week]
-- Create list of habits screen [5 hours] - UI and Connect to Code
-- Create more information/add habits screen [5 hours] - UI and Connect to Code except for alarm
+- Create list of habits screen [5 hours] - Make Screen and View Controller
+- Create more information/add habits screen [5 hours] - Make Screen and View Controller to Code except for alarm
 
 #### Week 2
 _finishing a usable build_
