@@ -44,24 +44,21 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 
 #### External services
 - Google Calendar API
-- Google Charts API
-- Clock API
 - Firebase
+- CoreData
 
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
-- habitsView - list of habits/tasks / points
-- habitDetailsView - more information of habits (i.e. alarm time) / edit alarm time
-- addHabitView - add a habit
+- ListHabitsView - list of habits/tasks / points
+- HabitInformationView - more information of habits (i.e. alarm time) / edit alarm time / add new habit
 - calendarView - tracking calendar
 - storeView - store
 
 * View Controllers
   * [list all view controllers you will need] 
-- habitsViewController
-- habitDetailsViewController
-- addHabitViewController
+- ListHabitsViewController
+- HabitInformationViewController
 - calendarViewController
 - storeViewController
 
@@ -85,14 +82,14 @@ A normal user would input all their daily/weekly tasks along with an optional ti
 _planing your app_
 * [goals for the week]
 - Create list of habits screen [5 hours] - UI and Connect to Code
-- Create more information screen [5 hours] - UI and Connect to Code
-- Create add habits screen [5 hours] - UI and Connect to Code except for alarm
+- Create more information/add habits screen [5 hours] - UI and Connect to Code except for alarm
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-- Add alarm to add habits screen [2 day]
-- Create calendar API [3 days]
+- Implement CoreData [1 day]
+- Add alarm to add habits screen [2 days]
+- Create calendar API [2 days]
 
 #### Week 3
 * [goals for the week]
@@ -106,7 +103,8 @@ _finishing a usable build_
 - Finalize everything [1 day]
 - Make logo, … [1 day]
 - Write descriptions [1 day]
-- Ship
+- Fixing bugs and more polishing - ongoing timeframe - make sure there aren’t any majorbugsUser testing [3 hours]
+- Launching the app [8-12 hours] - setting up developer account and iTunes account,then uploading to iTunes account
 
 #### Week 5
 
